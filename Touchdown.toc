@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Touchdown
+## Notes: Shows the time of each flight on the flight map, and a countdown while you fly.
+## Author: Cody
+## Version: 0.1.0
+## SavedVariables: TouchdownDB
+
+Data.lua
+Core.lua
+Touchdown.lua
