@@ -51,14 +51,14 @@ eq(Core.Time(Key(2, 6), { Key(2, 6), Key(6, 7) }, 1, {}, data), 240, "count of 1
 
 -- Line
 eq(Core.Line(197, true), "Flight time: |cffffffff3:17|r", "a measured time")
-eq(Core.Line(197, false), "Flight time: |cffffffff~3:17|r", "an estimate")
+eq(Core.Line(197, false), "Flight time: |cffffffff≈3:17|r", "an estimate")
 
 -- Countdown: (name, total, elapsed, exact)
 eq(Core.Countdown("Ironforge", 197, 0, true), "Ironforge  3:17", "at the start")
 eq(Core.Countdown("Ironforge", 197, 60, true), "Ironforge  2:17", "after a minute")
-eq(Core.Countdown("Ironforge", 197, 60, false), "Ironforge  ~2:17", "an estimate")
+eq(Core.Countdown("Ironforge", 197, 60, false), "Ironforge  ≈2:17", "an estimate")
 eq(Core.Countdown("Ironforge", 197, 197, true), "Ironforge  0:00", "at the end")
-eq(Core.Countdown("Ironforge", 197, 230, false), "Ironforge  ~0:00", "a flight longer than its estimate")
+eq(Core.Countdown("Ironforge", 197, 230, false), "Ironforge  ≈0:00", "a flight longer than its estimate")
 eq(Core.Countdown("Ironforge", nil, 42, false), "Ironforge  +0:42", "no time: the time so far")
 
 -- Learn

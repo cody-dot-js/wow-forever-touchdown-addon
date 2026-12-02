@@ -4,7 +4,7 @@
 -- of the flight. In flight, a small box at the top of the screen counts down.
 --
 -- The game has no API for the time of a flight. Data.lua has an estimate for
--- each direct flight, shown with "~". When you land, the add-on keeps the
+-- each direct flight, shown with "≈". When you land, the add-on keeps the
 -- time that the flight took, and shows that time from then on.
 --
 -- The box is the only frame with an OnUpdate script. It is shown from the

@@ -30,7 +30,7 @@ Read [README.md](README.md) first: **How it works** and **Design rules**.
 - A new test must be able to fail: break the code, see the test fail, then restore the code.
 - Do not edit `Data.lua`. Change `tools/build_data.py` and run it.
 - Keep the one `OnUpdate` script on the box, and keep the box hidden when there is no flight.
-- A time that is not a measured one keeps its `~`.
+- A time that is not a measured one keeps its `≈`.
 - The source of the game UI for a client build is on wago.tools (search `flightmap` in the files of the build). Read it before you depend on a frame of the game.
 - A new add-on file goes in `Touchdown.toc` and in the file list in `tools/package.sh`. A new file that is not for the game goes in `.gitattributes`.
 - Run `tools/package.sh` after a commit that adds or removes a file.

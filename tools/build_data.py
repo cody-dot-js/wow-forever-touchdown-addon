@@ -8,7 +8,7 @@ each path and writes an estimate of its time, in seconds, as Lua.
 The estimate is the length of the path at SPEED yards for each second, plus
 the stops on the path. It is not exact: the server can fly at a different
 speed, and it cuts the corners where two paths join. The add-on shows these
-times with "~", and replaces them with the time that it measures in flight.
+times with "≈", and replaces them with the time that it measures in flight.
 
 Usage:
     python3 tools/build_data.py [--build 1.60.1.71139] [--cache tools/.cache]

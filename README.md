@@ -3,18 +3,18 @@
 A World of Warcraft add-on for the **WoW Forever** client. It shows the time of each flight on the flight map, and a countdown while you fly.
 
 ```
-Flight time: ~4:02
+Flight time: ≈4:02
 ```
 
 ```
-Ironforge, Dun Morogh  ~3:41
+Ironforge, Dun Morogh  ≈3:41
 ```
 
 ## What it does
 
 - **On the flight map.** Point at a destination. Its tooltip gets a line with the time of the flight.
 - **In flight.** A small box at the top of the screen shows the destination and the time that remains. It goes away when you land.
-- **Estimate, then exact.** A time with `~` is an estimate from the flight paths of the game. When you land, the add-on keeps the time that the flight took. From then on, that flight shows its measured time, with no `~`, for each character on the account.
+- **Estimate, then exact.** A time with `≈` is an estimate from the flight paths of the game. When you land, the add-on keeps the time that the flight took. From then on, that flight shows its measured time, with no `≈`, for each character on the account.
 - **Reload.** A `/reload` in flight continues the countdown.
 
 There are no options and no commands.

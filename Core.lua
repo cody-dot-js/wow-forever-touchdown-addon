@@ -52,10 +52,12 @@ function Core.Time(key, hops, count, learned, data)
 end
 
 local function Mark(exact)
-  return exact and "" or "~"
+  -- The game font draws "~" at the top of the line, as an accent. "≈"
+  -- sits at the middle of the digits.
+  return exact and "" or "≈"
 end
 
---- The tooltip line for a flight: "Flight time: 3:17". An estimate has "~".
+--- The tooltip line for a flight: "Flight time: 3:17". An estimate has "≈".
 function Core.Line(seconds, exact)
   return "Flight time: |cffffffff" .. Mark(exact) .. Core.Clock(seconds) .. "|r"
 end
