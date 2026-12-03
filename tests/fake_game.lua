@@ -109,6 +109,8 @@ function Fake.Install(options)
     UIParent = Fake.screen,
     GameTooltip = tooltip,
     GameTooltipTextLeft1 = { GetText = function() return tooltip.lines[1] end },
+    -- The client hides the text `Fake.secret` from add-ons.
+    issecretvalue = function(value) return Fake.secret ~= nil and value == Fake.secret end,
     Enum = { FlightPathState = { Current = CURRENT, Reachable = REACHABLE, Unreachable = UNREACHABLE } },
     CreateFrame = function(kind, _, parent) return Fake.New(kind, parent) end,
     hooksecurefunc = function(name, hook)

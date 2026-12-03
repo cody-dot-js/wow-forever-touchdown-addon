@@ -51,6 +51,14 @@ Case("other tooltips keep their lines", nil, function()
   eq(Fake.Tooltip(IRONFORGE), "", "a tooltip after the flight map closed")
 end)
 
+Case("a tooltip with a text that the client hides keeps its lines", nil, function()
+  Fake.Open()
+  Fake.secret = IRONFORGE
+  eq(Fake.Hover(IRONFORGE), "", "a secret first line")
+  Fake.secret = nil
+  eq(Fake.Hover(IRONFORGE), "Flight time: |cffffffff≈4:00|r", "the same line when the client shows it")
+end)
+
 Case("the box counts down in flight and goes away on landing", nil, function()
   Fake.Open()
   eq(Fake.Countdown(), "", "box on the flight map")

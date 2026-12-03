@@ -72,7 +72,11 @@ end
 --- destination is its name.
 local function OnTooltip(tooltip)
   if not open then return end
-  local slot = slots[GameTooltipTextLeft1:GetText()]
+  local first = GameTooltipTextLeft1:GetText()
+  -- The client hides some texts in combat ("secret" values). A secret value
+  -- as a table key is an error.
+  if issecretvalue and issecretvalue(first) then return end
+  local slot = slots[first]
   if not slot then return end
   local seconds, sure = Route(slot)
   if not seconds then return end
